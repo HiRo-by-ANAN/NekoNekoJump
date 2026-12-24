@@ -12,11 +12,8 @@
 
 <p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/en/"><b>Visit the website</b></a></p>
 
-> The kitten is one step from home.<br>
-> Will you push, or let it roll?
-
 > [!NOTE]
-> This repository only holds the game’s website. The game is not open source and its code is not here.
+> This repository only holds the game’s website and a short introduction. [See the website for more](https://hiro-by-anan.github.io/NekoNekoJump/en/).
 
 <table>
 <tr><td align="center" width="33%"><img src="media/play-bounce.gif" width="220" alt="Off the walls"><br><b>Off the walls</b></td><td align="center" width="33%"><img src="media/play-snow.gif" width="220" alt="Snowy night ice"><br><b>Snowy night ice</b></td><td align="center" width="33%"><img src="media/play-beach.gif" width="220" alt="Beach windmills"><br><b>Beach windmills</b></td></tr>

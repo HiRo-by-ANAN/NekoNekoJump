@@ -12,11 +12,8 @@
 
 <p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/ja/"><b>公式サイトへ</b></a></p>
 
-> おうちまで、あと一歩。<br>
-> 押してあげる？ それとも転がって帰る？
-
 > [!NOTE]
-> ここにあるのは公式サイトのファイルだけです。ゲーム本体はオープンソースではなく、ソースコードは含まれていません。
+> ここにあるのは、ゲームの公式サイトと一部の紹介だけです。[くわしくはこちら](https://hiro-by-anan.github.io/NekoNekoJump/ja/)。
 
 <table>
 <tr><td align="center" width="33%"><img src="media/play-bounce.gif" width="220" alt="カベで跳ね返す"><br><b>カベで跳ね返す</b></td><td align="center" width="33%"><img src="media/play-snow.gif" width="220" alt="雪の夜の氷"><br><b>雪の夜の氷</b></td><td align="center" width="33%"><img src="media/play-beach.gif" width="220" alt="砂浜の風車"><br><b>砂浜の風車</b></td></tr>

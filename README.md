@@ -12,11 +12,8 @@
 
 <p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/"><b>前往官方網站</b></a></p>
 
-> 小貓離家只差一步。<br>
-> 你來推，還是牠自己滾回去？
-
 > [!NOTE]
-> 這裡只放遊戲的官方網站。遊戲本身不開源，這個儲存庫沒有遊戲原始碼。
+> 這裡只放遊戲的官方網站與部分介紹，請[點入查看詳情](https://hiro-by-anan.github.io/NekoNekoJump/)。
 
 <table>
 <tr><td align="center" width="33%"><img src="media/play-bounce.gif" width="220" alt="撞牆反彈"><br><b>撞牆反彈</b></td><td align="center" width="33%"><img src="media/play-snow.gif" width="220" alt="雪夜滑冰"><br><b>雪夜滑冰</b></td><td align="center" width="33%"><img src="media/play-beach.gif" width="220" alt="沙灘風車"><br><b>沙灘風車</b></td></tr>
