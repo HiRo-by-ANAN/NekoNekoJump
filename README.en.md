@@ -16,13 +16,13 @@
 > This repository only holds the game’s website and a short introduction. [See the website for more](https://hiro-by-anan.github.io/NekoNekoJump/en/).
 
 <table>
-<tr><td align="center" width="33%"><img src="media/play-bounce.gif" width="220" alt="Off the walls"><br><b>Off the walls</b></td><td align="center" width="33%"><img src="media/play-snow.gif" width="220" alt="Snowy night ice"><br><b>Snowy night ice</b></td><td align="center" width="33%"><img src="media/play-beach.gif" width="220" alt="Beach windmills"><br><b>Beach windmills</b></td></tr>
-<tr><td align="center" width="33%"><img src="media/play-tube.gif" width="220" alt="Paper tube tunnels"><br><b>Paper tube tunnels</b></td><td align="center" width="33%"><img src="media/play-concert.gif" width="220" alt="Rising stage"><br><b>Rising stage</b></td><td align="center" width="33%"><img src="media/play-candy.gif" width="220" alt="Magic candy"><br><b>Magic candy</b></td></tr>
+<tr><td align="center" width="33%"><img src="media/play-soccer.gif" width="220" alt="Be the ball"><br><b>Be the ball</b></td><td align="center" width="33%"><img src="media/play-paint.gif" width="220" alt="Paint a rainbow"><br><b>Paint a rainbow</b></td><td align="center" width="33%"><img src="media/play-treasure.gif" width="220" alt="Treasure hunt"><br><b>Treasure hunt</b></td></tr>
+<tr><td align="center" width="33%"><img src="media/play-tower.gif" width="220" alt="Up the lighthouse"><br><b>Up the lighthouse</b></td><td align="center" width="33%"><img src="media/play-festival.gif" width="220" alt="Ride a firework"><br><b>Ride a firework</b></td><td align="center" width="33%"><img src="media/play-train.gif" width="220" alt="The ninja train"><br><b>The ninja train</b></td></tr>
 </table>
 
 ## Features
 
-- **16 chapters, 192 levels**: Start in a living room at night and travel to caves, mazes and a mini golf course. Each chapter brings new contraptions.
+- **24 chapters, 320 levels**: Start in a living room at night, travel through mazes and caves, and reach Ninja Isle. Each chapter brings new contraptions.
 - **Make your own**: Place walls and contraptions in the map workshop. Clear your map once and you can send it to friends as a share code or QR code.
 - **Play face to face**: On the same Wi-Fi, take turns setting puzzles for each other, or host a party for the whole room.
 - **Purple stars**: Beat a level in fewer shots than par for fireworks and a purple star.

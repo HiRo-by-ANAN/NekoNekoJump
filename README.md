@@ -16,13 +16,13 @@
 > 這裡只放遊戲的官方網站與部分介紹，請[點入查看詳情](https://hiro-by-anan.github.io/NekoNekoJump/)。
 
 <table>
-<tr><td align="center" width="33%"><img src="media/play-bounce.gif" width="220" alt="撞牆反彈"><br><b>撞牆反彈</b></td><td align="center" width="33%"><img src="media/play-snow.gif" width="220" alt="雪夜滑冰"><br><b>雪夜滑冰</b></td><td align="center" width="33%"><img src="media/play-beach.gif" width="220" alt="沙灘風車"><br><b>沙灘風車</b></td></tr>
-<tr><td align="center" width="33%"><img src="media/play-tube.gif" width="220" alt="紙捲筒隧道"><br><b>紙捲筒隧道</b></td><td align="center" width="33%"><img src="media/play-concert.gif" width="220" alt="升降舞台"><br><b>升降舞台</b></td><td align="center" width="33%"><img src="media/play-candy.gif" width="220" alt="神奇糖果"><br><b>神奇糖果</b></td></tr>
+<tr><td align="center" width="33%"><img src="media/play-soccer.gif" width="220" alt="把自己踢進球門"><br><b>把自己踢進球門</b></td><td align="center" width="33%"><img src="media/play-paint.gif" width="220" alt="畫出彩虹"><br><b>畫出彩虹</b></td><td align="center" width="33%"><img src="media/play-treasure.gif" width="220" alt="尋寶去"><br><b>尋寶去</b></td></tr>
+<tr><td align="center" width="33%"><img src="media/play-tower.gif" width="220" alt="爬上燈塔"><br><b>爬上燈塔</b></td><td align="center" width="33%"><img src="media/play-festival.gif" width="220" alt="坐上煙火"><br><b>坐上煙火</b></td><td align="center" width="33%"><img src="media/play-train.gif" width="220" alt="跳上忍者列車"><br><b>跳上忍者列車</b></td></tr>
 </table>
 
 ## 特色
 
-- **16 個章節，192 關**：從夜晚的客廳出發，一路走到洞穴、迷宮和迷你高爾夫球場。每一章都有新的機關。
+- **24 個章節，320 關**：從夜晚的客廳出發，穿過迷宮和洞穴，一路來到忍者之島。每一章都有新的機關。
 - **自己出題**：在地圖工坊擺牆壁、放機關。自己先過關一次，就能把地圖做成分享碼或 QR Code 傳給朋友。
 - **面對面對戰**：同一個 Wi-Fi 下，兩個人輪流出題，或開一場派對一起比。
 - **紫色星星**：用比標準桿更少的步數過關，就會放煙火，還有一顆紫星。
