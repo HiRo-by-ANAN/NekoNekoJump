@@ -10,7 +10,7 @@
 
 <p align="center">A cat-flinging puzzle game for phones</p>
 
-<p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/en/"><b>Visit the website</b></a></p>
+<p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/en/"><b>Visit the website</b></a> · <a href="https://www.youtube.com/@Y.hiroyumelab">YouTube</a> · <a href="https://x.com/T_hiroyumelab">X</a></p>
 
 > [!NOTE]
 > This repository only holds the game’s website and a short introduction. [See the website for more](https://hiro-by-anan.github.io/NekoNekoJump/en/).

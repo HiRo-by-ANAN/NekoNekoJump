@@ -10,7 +10,7 @@
 
 <p align="center">貓咪彈射解謎手機遊戲</p>
 
-<p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/"><b>前往官方網站</b></a></p>
+<p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/"><b>前往官方網站</b></a> · <a href="https://www.youtube.com/@Y.hiroyumelab">YouTube</a> · <a href="https://x.com/T_hiroyumelab">X</a></p>
 
 > [!NOTE]
 > 這裡只放遊戲的官方網站與部分介紹，請[點入查看詳情](https://hiro-by-anan.github.io/NekoNekoJump/)。

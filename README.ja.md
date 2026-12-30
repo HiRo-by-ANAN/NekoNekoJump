@@ -10,7 +10,7 @@
 
 <p align="center">ねこを飛ばすパズルゲーム</p>
 
-<p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/ja/"><b>公式サイトへ</b></a></p>
+<p align="center"><a href="https://hiro-by-anan.github.io/NekoNekoJump/ja/"><b>公式サイトへ</b></a> · <a href="https://www.youtube.com/@Y.hiroyumelab">YouTube</a> · <a href="https://x.com/T_hiroyumelab">X</a></p>
 
 > [!NOTE]
 > ここにあるのは、ゲームの公式サイトと一部の紹介だけです。[くわしくはこちら](https://hiro-by-anan.github.io/NekoNekoJump/ja/)。
