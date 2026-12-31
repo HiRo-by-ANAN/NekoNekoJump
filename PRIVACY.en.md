@@ -2,7 +2,7 @@
 
 # Neko Neko Jump! Privacy Policy
 
-Last updated: 2026-12-29
+Last updated: 2027-01-01
 
 ## Article 1. Scope
 
@@ -42,6 +42,8 @@ This Policy applies to the Android game Neko Neko Jump! (listed on Google Play a
 - **Vibration**: used for touch feedback during play.
 
 The Game reads the tilt angle of the device in order to move the scenery accordingly. This reading is used only at that moment and is not stored or sent. The user may disable this effect in the settings.
+
+To keep results fair, the Game analyses on the device, while the user pulls to aim, where touches come from, the path they follow and the time between them, in order to tell whether a cheat tool or script is operating the Game. This analysis is used only for an immediate decision. Touch data is neither stored nor transmitted, and it is not used to identify the user. A clear found to be automated is handled in accordance with the Terms of Use, and its mark is stored only on the user's device.
 
 ## Article 7. Disclosure to Third Parties
 

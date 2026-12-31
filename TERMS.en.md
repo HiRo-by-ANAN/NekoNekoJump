@@ -2,7 +2,7 @@
 
 # Neko Neko Jump! Terms of Use
 
-Last updated: 2026-12-29
+Last updated: 2027-01-01
 
 ## Article 1. General
 
