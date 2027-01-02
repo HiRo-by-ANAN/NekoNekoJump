@@ -2,7 +2,7 @@
 
 # Neko Neko Jump! Terms of Use
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 ## Article 1. General
 
@@ -19,14 +19,15 @@ Last updated: 2027-01-01
 
 Without the Provider's prior written consent, the user shall not:
 
-- **Reverse engineer**: decompile, disassemble, decrypt or take apart the Game, or otherwise obtain its source code, level data or algorithms.
+- **Reverse engineer**: decompile, disassemble, decrypt or take apart the Game, or otherwise obtain its source code, level data or algorithms, including by giving the Game's installation package, program or level files to artificial intelligence or automated tools to analyse, extract or rewrite.
+- **Make solving tools**: use the Game's program or level data to make, distribute or sell automatic solving tools, or publicly distribute solutions computed by them.
 - **Cheat**: make, use, distribute or sell cheat scripts, automation programs, modified or cracked versions or save editors, or circumvent the Game's detection and protection measures.
 - **Copy or plagiarise**: reproduce, adapt, plagiarise or imitate the Game's code, levels, characters, images, animation, music, text, name or icon, or extract its material for any other use, including in other games or products.
 - **Distribute without permission**: sell, rent, republish or redistribute the Game, or remove or alter its rights notices.
 - **Harm others**: use player names, map names or map content to harass, impersonate or harm others, or to spread unlawful content.
 - **Disrupt play**: interfere with the LAN matches of other users.
 
-This Article does not apply to acts expressly permitted by law that cannot be excluded by contract, or to the activities described in Article 2, paragraph 2. Third-party open-source software may be used under its own licences.
+This Article does not apply to acts expressly permitted by law that cannot be excluded by contract, to the activities described in Article 2, paragraph 2, to guides and impressions drawn from the user's own play, or to asking artificial intelligence about screenshots, or translating them, for the user's own play. Third-party open-source software may be used under its own licences.
 
 ## Article 4. Breach and Legal Responsibility
 

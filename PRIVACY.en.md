@@ -2,7 +2,7 @@
 
 # Neko Neko Jump! Privacy Policy
 
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 
 ## Article 1. Scope
 
@@ -13,7 +13,7 @@ This Policy applies to the Android game Neko Neko Jump! (listed on Google Play a
 - The Game requires no account, and the Provider operates no servers. Unless the user chooses to send an email, the Provider does not receive the user's personal data, progress or maps.
 - The Game does not track users for advertising and does not use the advertising ID.
 - Progress is stored on the user's device.
-- The Game uses the network only to check the time, scan QR codes, play over LAN and move progress to another device ("Kitten moves house"), as set out in Article 4.
+- The Game uses the network only to check the time, check for updates, scan QR codes, play over LAN and move progress to another device ("Kitten moves house"), as set out in Article 4.
 
 ## Article 3. Data Stored on the Device
 
@@ -30,6 +30,8 @@ This Policy applies to the Android game Neko Neko Jump! (listed on Google Play a
 
 **4. Kitten moves house.** When the user chooses to move progress to another device, the two devices send the following data directly to each other on the same Wi-Fi network: player name, level progress and results, dried fish, items and outfits, achievements, maps, the Game version, and random identifiers used only to tell the two devices apart. The content is encrypted with a one-time key contained in the QR code and does not pass through the Provider or any server on the internet. Once the new device has confirmed receipt and the user has confirmed erasure on the old device, this data is deleted from the old device.
 
+**5. Checking for updates.** When the Game starts or returns to the main menu, it asks Google Play whether a new version is available. If the user agrees to update, Google Play downloads and installs it. Google states that, in order to determine whether an update is available and its size, it collects device metadata, the application version and the list of installed modules; that this data is encrypted, is not transferred to third parties, and is deleted after a fixed retention period. The Provider does not receive this data.
+
 ## Article 5. Content Shared by the User
 
 1. A map shared as a share code or QR code contains the map, its name, the user's player name and the user's clear record.
@@ -37,7 +39,7 @@ This Policy applies to the Android game Neko Neko Jump! (listed on Google Play a
 
 ## Article 6. Permissions
 
-- **Network and network state**: used to check the time, play over LAN and move progress to another device.
+- **Network and network state**: used to check the time, check for updates, play over LAN and move progress to another device.
 - **Local network (nearby devices)**: used only to find and play with other users on the same Wi-Fi network and to move progress to another device. Consent is requested when either function is first used. Refusal does not affect other functions.
 - **Vibration**: used for touch feedback during play.
 
@@ -51,6 +53,7 @@ The Provider does not sell user data or provide it to advertisers or data broker
 
 - Google Privacy Policy: https://policies.google.com/privacy
 - ML Kit data disclosure: https://developers.google.com/ml-kit/android-data-disclosure
+- Google Play data statement for in-app updates: https://developer.android.com/guide/app-bundle/in-app-updates
 - Cloudflare Privacy Policy: https://www.cloudflare.com/privacypolicy/
 
 ## Article 8. Reports and Correspondence

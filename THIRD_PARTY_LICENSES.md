@@ -8,6 +8,7 @@ The game includes the following third-party software, each under its own licence
 | --- | --- | --- |
 | Capacitor (core, Android) | Copyright (c) 2017-present Drifty Co. | MIT |
 | Capacitor App & Preferences | Copyright 2020-present Ionic | MIT |
+| Capacitor App Update | Copyright (c) 2022 Robin Genz | MIT |
 | QR Code Generator for JavaScript | Copyright (c) 2009 Kazuhiko Arase | MIT |
 | AndroidX | The Android Open Source Project | Apache-2.0 |
 | Apache Cordova Android | The Apache Software Foundation | Apache-2.0 |
@@ -16,8 +17,10 @@ The game includes the following third-party software, each under its own licence
 | JSpecify | The JSpecify Authors | Apache-2.0 |
 | Firebase components, Google DataTransport, javax.inject | Google LLC and the JSR-330 Expert Group | Apache-2.0 |
 | Google code scanner & ML Kit (Play services) | Google LLC | ML Kit Terms of Service |
+| In-app updates (Google Play Core) | Google LLC | Play Core SDK Terms of Service |
 
 ML Kit Terms of Service: https://developers.google.com/ml-kit/terms
+Play Core SDK Terms of Service: https://developer.android.com/guide/playcore/license
 
 QR Code is a registered trademark of DENSO WAVE INCORPORATED in Japan and in other countries.
 
